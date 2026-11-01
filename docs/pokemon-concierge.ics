@@ -4,12 +4,12 @@ PRODID:-//Pokemon Concierge//Dynamic Calendar//FR
 CALSCALE:GREGORIAN
 X-WR-CALNAME:Pokemon Concierge Legendaire
 BEGIN:VEVENT
-UID:pokemon-concierge-2026-10@github.com
-DTSTAMP:20261001T141630Z
-DTSTART:20261001T100000
-DTEND:20261001T103000
-SUMMARY:🎃 Halloween Pokémon - Pokémon Monthly Experience
-DESCRIPTION:Pokémon Concierge Légendaire\n\nExpédition : 🎃 Halloween Pokémon\nPokémon vedettes : Ectoplasma, Mimiqui et les Pokémon Spectre\n\nUne expédition nocturne à la recherche des mystères Pokémon.\n\nBudget : 50 € maximum\nScore : 85/100\nVerdict : 🟢 Badge obtenu : recommandé
+UID:pokemon-concierge-2026-11@github.com
+DTSTAMP:20261101T140555Z
+DTSTART:20261101T100000
+DTEND:20261101T103000
+SUMMARY:🌟 Nouvelle aventure Pokémon - Pokémon Monthly Experience
+DESCRIPTION:Pokémon Concierge Légendaire\n\nExpédition : 🌟 Nouvelle aventure Pokémon\nPokémon vedettes : Pokémon du mois\n\nUn nouveau chapitre dans le voyage du dresseur.\n\nBudget : 50 € maximum\nScore : 85/100\nVerdict : 🟢 Badge obtenu : recommandé
 RRULE:FREQ=MONTHLY;BYMONTHDAY=1
 END:VEVENT
 END:VCALENDAR
